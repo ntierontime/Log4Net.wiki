@@ -1,1 +1,1 @@
-**nTier On Time - Visual Studio Solution and C# Code Generator** ntierontime@gmail.com
+**nTier On Time - Visual Studio Solution and C# Code Generator** 
