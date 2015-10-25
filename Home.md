@@ -1,5 +1,3 @@
-#Home
-
 nTier On Time is developing a code generator with a Single Codebase solution  for cross-platform systems, which is taking .dbml(Linq To Sql) and/or .edmx(Entity Framework) file as input, generates:
 
 * a full Visual Studio solution with all projects and linked projects for Single Codebase cross-platform systems.
