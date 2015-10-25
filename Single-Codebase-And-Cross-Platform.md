@@ -1,0 +1,59 @@
+Single Codebase strategy relies on having one codebase that may be compiled to multiple platform-specific formats. One technique is conditional compilation. With this technique, code that is common to all platforms is not repeated. Blocks of code that are only relevant to certain platforms are made conditional, so that they are only interpreted or compiled when needed. Another technique is separation of functionality, which disables functionality not supported by client browsers or operating systems, while still delivering a complete application to the user. The complexities of client differentiation are hidden behind a single, unified API.
+
+A lot of efforts already are contributed to make this dream come true:
+* JVM can be deployed to Linux/Unit and Windows, developers can develop application using Java
+  - 3rd party platforms or APIs can make Java code run on iOS, e.g. RoboVM
+* .Net Platform, C\# developers can write single codebase which officially support all Windows related OS.
+  - 3rd party platforms or APIs can make C\# run on Android, iOS and MacOS, e.g. Mono, MonoGame
+
+# Single Language and Single Codebase
+C\# is one of the most popular programming languages in developer world. Developers can develop all types of applications: web applications, mobile applications, desktop applications, and game applications. C\# can, not only develop applications for windows OS, but also for iOS, Android, and Playstation and Wii with help from 3rd part APIs and platforms.
+
+Front-end and back-end are terms used to characterize program interfaces and services relative to the initial user of these interfaces and services. (The "user" may be a human being or a program.) 
+
+## Backend Single Language and Single Codebase 
+A "back-end" application or program serves indirectly in support of the front-end services, usually by being closer to the required resource or having the capability to communicate with the required resource, e.g. databases.
+
+In n-Tier architecture, a "back-end" application includes Data Layer, Business Layer and Services Layer. Abstract efforts can be applied to these layers, e.g. IoC (Inversion of Control) 
+* Allow different data access technologies in Data Layer, e.g. Linq to Sql, EntityFramework, ADO.Net, etc.
+* Allow different workflow logic technologies  in Business  Layer, e.g. Windows Workflow Foundation, etc.
+* Allow different service interface technologies in Service Layer, e.g. SOAP and/or RESTful, Xml/JSON, etc.
+
+Mobile applications and Game applications are connecting to remote backend server via web services to access data sources, either SOAP or RESTful.
+
+Web and desktop applications can connect to backend either directly to database or remotely via web services.
+Most of backend code can be re-use in Single Codebase by Single Language C\#. Service Layer may need different markup, e.g. Wcf and/or Asp.Net web services
+
+## Multiple Frontend Markup Languages
+Frontend applications is Presentation Layer in n-Tier architecture, which separate into User Interface Components and Presentation Logic Components. 
+
+A lot of technologies are used in web, mobile, desktop and game User Interface applications development, e.g. Html, Css, Javascript, Asp.Net Web Form markup, Asp.Net Mvc markup/syntax, Xaml, or C\# code, etc.
+
+And best practices of user experience also vary across different types of applications:
+* Touch screen of Mobile applications.
+* Mouse and Keyboard controlled user interfaces.
+* Styles and Layouts, and even UI components vary based on size of screen, e.g. Switch control for On/Off.
+Presentation Logic Components can be shared across same type of technologies:
+* Mvc for Asp.Net engine and Rasor engine for Asp.Net Mvc.
+* MVVM for Wpf, Silverlight, and Windows Phone applications.
+* MVP + Data binding for Asp.Net Web Form and Windows Form Applications.
+So, both User Interface Components couldn’t share between different types of applciations.
+
+Presentation Logic Components may be re-used in same type of application, e.g. mobile applications. 
+
+# Applications Tree of Single Codebase
+In Single Codebase systems:
+* Backend is Tree Trunk. Developer can have Single Codebase for most Backend Applications. 
+* Frontends are Tree Leaves. Developer can’t have Single Codebase for most Frontend Applications.
+See upper cross-platform application tree. Single Language C# and Single codebase can provide:
+* Web application, Asp.Net Web Form, Asp.Net Mvc, and Silverlight
+* Mobile application:
+  - Standard Windows Phone 7.5/8.0 on Windows  Phones
+  - Android and iOS by using Html 5 and Css by customizing Asp.Net Mvc application
+  - Android and iOS native application via 3rd party platform, e.g. Mono
+* Desktop application:
+  - Standard WPF or windows form on Windows OS
+  - Linux and Mac OS on top of Mono
+* Game 
+  - Standard XNA Xbox games on Xbox One or Xbox 360 operating system (Windows like)
+  - Playstation or Wii games on top of MonoGame
