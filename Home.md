@@ -23,4 +23,4 @@ Mandatory Visual Studio Tools you need:
 * Nuget: https://www.nuget.org/
 * Project Linker: https://visualstudiogallery.msdn.microsoft.com/273dbf44-55a1-4ac6-a1f3-0b9741587b9a
 
-Please feel free email your .dbml/.edmx to ntierontime@gmail.com. A .zip file will be emailed back to you with generated solution similar to Log4Net demo solution. It is promised that your .dbml/.edmx will be removed after .zip file is sent out. 
+Please feel free email your .dbml/.edmx to ntierontime@gmail.com. A .zip file will email back to you with generated solution similar to Log4Net demo solution. It is promised that your .dbml/.edmx will be removed after .zip file is sent out. 
