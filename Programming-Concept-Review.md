@@ -1,36 +1,41 @@
 # Architecture Design Patterns
 There are tons of articles talking about Architecture Design Patterns, the following Architecture Design Patterns are used and generated.
 * Service-oriented architecture(SOA)
+* Separate Of Concern/Inversion of control(IoC)
 * Model–View–Presenter(MVP)
 * Model–View–Controller(MVC)
 * Model View ViewModel(MVVM)
-* Separate Of Concern/Inversion of control(IoC)
 
 ## Service-oriented architecture(SOA)
 Wcf Web Application project and Wcf Client projects for different platforms are generated.
 WebApi is also generated for Asp.Net Mvc in Controller project, and consumed in Asp.Net Mvc project.
 
-## Model–View–Presenter(MVP)
+## Separate Of Concern/Inversion of control(IoC)
+IoC is used when:
+* Common Business Layer calling Data Access Layer
+* UI Process Layer calling Common Business Layer 
+
+## Generated MVP, MVC and MVVM
+MVP, MVC and MVVM are used in generated solutions. Please see following chart for major differences.
+
+![](https://github.com/ntierontime/Documents/blob/master/Images/TreeOfSingleCodebaseAndCross-latform.png)
+
+### Model–View–Presenter(MVP)
 MVP is used in WebForm Application.
 
-## Model–View–Controller(MVC)
+### Model–View–Controller(MVC)
 MVC is used in Asp.Net Mvc Project.
 
 MVC will be used in future:
 * Asp.Net MVC with AngularJS, AngularJS UI and Bootstrap.
 * Html 5/Css 3 web application with AngularJS, AngularJS UI and Bootstrap.
 
-## Model View ViewModel(MVVM)
+### Model View ViewModel(MVVM)
 MVVM is used in several platform: WPF desktop application, Windows App Store, Windows Phone App, and Silverlight.
 
 MVVM will be used in future:
 * Xamarin IOS Mobile Applications.
 * Xamarin Android Mobile Applications.
-
-## Separate Of Concern/Inversion of control(IoC)
-IoC is used when:
-* Common Business Layer calling Data Access Layer
-* UI Process Layer calling Common Business Layer 
 
 # Single Responsibility Principle
 “In object-oriented programming, the single responsibility principle states that every class should have responsibility over a single part of the functionality provided by the software, and that responsibility should be entirely encapsulated by the class. All its services should be narrowly aligned with that responsibility.”([From Wikipedia](https://en.wikipedia.org/wiki/Single_responsibility_principle))
