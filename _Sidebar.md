@@ -1,7 +1,7 @@
 # Table Of Content
 * [Quick Start][QuickStart]
   - [Run Log4Net solution][RunLog4Netsolution]
-  - [Request of Code Generation][https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation]
+  - [Request of Code Generation][RunLog4Netsolution]
 * [Introduction][home]
   - [Cross Platform][Single-Codebase-And-Cross-Platform]
   - [Programming Concept][Programming-Concept-Review]
