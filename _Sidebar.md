@@ -1,6 +1,6 @@
 # Table Of Content
 * [Quick Start][QuickStart]
-  - [Run Log4Net solution]:[RunLog4Netsolution]
+  - [Run Log4Net solution][RunLog4Netsolution]
 * [Introduction][home]
   - [Cross Platform][Single-Codebase-And-Cross-Platform]
   - [Programming Concept][Programming-Concept-Review]
