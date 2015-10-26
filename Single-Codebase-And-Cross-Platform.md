@@ -42,6 +42,9 @@ So, both User Interface Components couldn’t share between different types of a
 Presentation Logic Components may be re-used in same type of application, e.g. mobile applications. 
 
 # Applications Tree of Single Codebase
+
+![](https://github.com/ntierontime/Documents/blob/master/Images/TreeOfSingleCodebaseAndCross-latform.png)
+
 In Single Codebase systems:
 * Backend is Tree Trunk. Developer can have Single Codebase for most Backend Applications. 
 * Frontends are Tree Leaves. Developer can’t have Single Codebase for most Frontend Applications.
