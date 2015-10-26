@@ -1,1 +1,2 @@
-[TOC]
+# My menu
+* [Home][home]
