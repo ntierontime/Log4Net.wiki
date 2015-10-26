@@ -18,7 +18,7 @@ IoC is used when:
 ## Generated MVP, MVC and MVVM
 MVP, MVC and MVVM are used in generated solutions. Please see following chart for major differences.
 
-![](https://github.com/ntierontime/Documents/blob/master/Images/TreeOfSingleCodebaseAndCross-latform.png)
+![](https://github.com/ntierontime/Documents/blob/master/Images/Comparison_MVC_MVP_MVVM.png)
 
 ### Model–View–Presenter(MVP)
 MVP is used in WebForm Application.
