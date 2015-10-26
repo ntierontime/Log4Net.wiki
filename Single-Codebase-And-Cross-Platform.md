@@ -60,3 +60,34 @@ See upper cross-platform application tree. Single Language C# and Single codebas
 * Game 
   - Standard XNA Xbox games on Xbox One or Xbox 360 operating system (Windows like)
   - Playstation or Wii games on top of MonoGame
+
+# Visual Studio Key Features for Single Codebase And Cross Platform
+Two Visual Studio tools and one compilation feature are used the accomplish Single Codebase and Cross Platform.
+
+Nuget can automatically get online packages and add assembly references.
+
+Project Linker helps developer share same code file in projects for different platforms. C# #if Preprocessor Directives is used to control code snippets in shared code file to be compiled to target platforms via symbol defined in project settings.
+
+## Nuget
+NuGet is a free and open source package manager for the .NET Framework. Some popular Nuget packages are used in generated C# solutions: e.g. Log4Net, AjaxControl Toolkit, MVVMLight, etc.
+
+Please goto [Nuget](https://www.nuget.org/), get Nuget onto Visual Studio.
+
+## Project Linker
+The original purpose of Project Linker is synchronizing files for WPF and Silverlight, now extended not only WinRT(Windows App Store) and Windows Phone, and any projects need share code files. This tool helps to automatically create and maintain links from a source project to a target project to share code that is common to any platform. Therefore, shared code can be written once and built for the target platform.
+
+Please goto [Project Linker in Visual Studio Gallery](https://visualstudiogallery.msdn.microsoft.com/273dbf44-55a1-4ac6-a1f3-0b9741587b9a), get Project Linker onto Visual Studio.
+
+Please refer [Project Linker tutorial](https://msdn.microsoft.com/en-us/library/ff921108(v=pandp.20).aspx).
+
+## C# #if Preprocessor Directives
+Preprocessor directives are commands that are interpreted by the compiler and affect the output or behavior of the build process.
+
+There is some code snippets only needed in one platform, some code snippets not needed in one platform. There are 3 pre-defined symbols:
+* NETFX_CORE, in Windows App Store projects
+* SILVERLIGHT, for Silverlight and Windows Phone projects. It is a Silverlight if only SILVERLIGHT defined.
+* WINDOWSPHONE, for Windows Phone projects only. It is a Windows Phone if both SILVERLIGHT and WINDOWSPHONE defined.
+
+In generated source code, which will be used together with #if to determine whether a code snippet should be compiled in one target platform.
+
+Please refer [C# Preprocessor Directives](https://msdn.microsoft.com/en-us/library/ed8yd1ha.aspx) for details.
