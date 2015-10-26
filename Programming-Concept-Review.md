@@ -1,3 +1,6 @@
+[[_TOC_]]
+
+
 # Architecture Design Patterns
 There are tons of articles talking about Architecture Design Patterns, the following Architecture Design Patterns are used and generated.
 * Service-oriented architecture(SOA)
