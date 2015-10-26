@@ -1,3 +1,8 @@
+Include 2 parts:
+
+* Run Log4Net solution
+* Request of Code Generation
+
 # Get this repository from Github.
 https://github.com/ntierontime/Log4Net
 
