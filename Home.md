@@ -1,6 +1,6 @@
 Welcome to the Log4Net wiki!
 
-# Log4Net
+# Visual Studio Log4Net solution for Single Codebase And Cross-Platform.
 A demo Visual Studio 2012 Solution for Single Codebase And Cross-Platform with following applications: Asp.Net Mvc, Asp.Net Web Form, WPF, Windows Phone, Windows App Store, Silverlight.
 
 Architecture and coding Details are described in Github wiki:
