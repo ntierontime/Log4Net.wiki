@@ -8,6 +8,8 @@
 * [Cross Platform][Single-Codebase-And-Cross-Platform]
   - [Programming Concept][Programming-Concept]
   - [Standardization][Standardization]
+  - [Solution Structure][Solution-Structure]
+
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
 [RequestofCodeGeneration]:https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation
@@ -17,3 +19,4 @@
 [Single-Codebase-And-Cross-Platform]: https://github.com/ntierontime/Log4Net/wiki/Single-Codebase-And-Cross-Platform
 [Generated-UI-Applications]: https://github.com/ntierontime/Log4Net/wiki/Generated-UI-Applications
 [Standardization]: https://github.com/ntierontime/Log4Net/wiki/Standardization
+[Solution-Structure]: https://github.com/ntierontime/Log4Net/wiki/Solution-Structure
