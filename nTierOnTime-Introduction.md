@@ -16,6 +16,8 @@ It will generate all types of applications that will suit most based on your dat
 
 # Why
 
+![](https://github.com/ntierontime/Documents/blob/master/Images/CostComparison_CodeGeneration.png)
+
 nTier On Time online solution generator is a cross-applications/cross-platform source code generator, which  can generate Single Codebase using latest C# technologies
 * Providing a set of re-usable cross-platform projects.
 * Providing a framework which can be used across solutions.
