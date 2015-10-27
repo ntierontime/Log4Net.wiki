@@ -3,6 +3,7 @@
 * [Quick Start][QuickStart]
   - [Run Log4Net solution][RunLog4Netsolution]
   - [Request of Code Generation][RunLog4Netsolution]
+* [nTierOnTime Introduction][nTierOnTime-Introduction]
 * [Cross Platform][Single-Codebase-And-Cross-Platform]
 * [Programming Concept][Programming-Concept]
 * [Generated Apps][Generated-UI-Applications]
@@ -11,6 +12,7 @@
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
 [RequestofCodeGeneration]:https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation
 [home]: https://github.com/ntierontime/Log4Net/wiki
+[nTierOnTime-Introduction]: https://github.com/ntierontime/Log4Net/wiki/nTierOnTime-Introduction
 [Programming-Concept]: https://github.com/ntierontime/Log4Net/wiki/Programming-Concept
 [Single-Codebase-And-Cross-Platform]: https://github.com/ntierontime/Log4Net/wiki/Single-Codebase-And-Cross-Platform
 [Generated-UI-Applications]: https://github.com/ntierontime/Log4Net/wiki/Generated-UI-Applications
