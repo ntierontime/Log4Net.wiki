@@ -1,4 +1,5 @@
 # Table Of Content
+* [Home][Home]
 * [Quick Start][QuickStart]
   - [Run Log4Net solution][RunLog4Netsolution]
   - [Request of Code Generation][RunLog4Netsolution]
