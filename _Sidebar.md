@@ -4,7 +4,7 @@
   - [Request of Code Generation][RunLog4Netsolution]
 * [Cross Platform][Single-Codebase-And-Cross-Platform]
 * [Programming Concept][Programming-Concept]
-* [Introduction][home]
+* [Generated Apps][Generated-UI-Applications]
 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
@@ -12,3 +12,4 @@
 [home]: https://github.com/ntierontime/Log4Net/wiki
 [Programming-Concept]: https://github.com/ntierontime/Log4Net/wiki/Programming-Concept
 [Single-Codebase-And-Cross-Platform]: https://github.com/ntierontime/Log4Net/wiki/Single-Codebase-And-Cross-Platform
+[Generated-UI-Applications]: https://github.com/ntierontime/Log4Net/wiki/Generated-UI-Applications
