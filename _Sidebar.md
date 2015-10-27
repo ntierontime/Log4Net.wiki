@@ -12,6 +12,8 @@
   - [Naming Convention][Naming-Convention]
     + [Framework Projects][Framework-Projects]
     + [Generated Projects][Generated-Projects]
+    + [Cross Cutting][Cross-Cutting]
+
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
 [RequestofCodeGeneration]:https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation
@@ -25,3 +27,4 @@
 [Naming-Convention]: https://github.com/ntierontime/Log4Net/wiki/Naming-Convention
 [Framework-Projects]: https://github.com/ntierontime/Log4Net/wiki/Framework-Projects
 [Generated-Projects]: https://github.com/ntierontime/Log4Net/wiki/Generated-Projects
+[Cross-Cutting]:https://github.com/ntierontime/Log4Net/wiki/Cross-Cutting
