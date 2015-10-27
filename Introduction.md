@@ -1,26 +1,10 @@
-nTier On Time is developing a code generator with a Single Codebase solution  for cross-platform systems, which is taking .dbml(Linq To Sql) and/or .edmx(Entity Framework) file as input, generates:
+Nowadays, applications are required to run on multiple operating systems, especially user interfaces.
+Building any application, web, windows, IOS, mobile apps on IOS/Android/Windows Phone, Xbox, etc., is a difficult experience - you will need to build everything from scratch, including a business logic layer, data access layer, and more. And this is just for a basic application. Add a sophisticated nTier structure and user interface to that, and advanced features such as reporting and charting. Once you get past all the bugs and integration issues that may arise in any steps, e.g. development/deployment. Months and Years may have passed. And if project requirements change, you might have to change everything.
 
-* a full Visual Studio solution with all projects and linked projects for Single Codebase cross-platform systems.
-* n-Tier architecture: Data Access Layer, Business Layer, Service Layer and Presentation Layer.
-* SOA architecture: WCF to support RESTFul, WebApi to support RESTFul Xml and JSON result.
-* UI and Design Pattern Currently Generated:
-  - Asp.Net Mvc on Mvc, JQuery, Bootstrap
-  - Asp.Net Web Form Application on MVP
-  - WPF desktop application on MVVM
-  - Windows App Store on MVVM
-  - Windows Phone 7/8 on MVVM
-  - Silverlight on MVVM
-* UI and Design Pattern working in progress:
-  - PhoneGap/Cordova with Angular JS, Angular JS UI and Bootstrap on Mvc/Mvw.
-  - IOS Native Mobile App on MVVM, Xamarin
-  - Android Native Mobile App on MVVM, Xamarin
-  - XBOX Application on MVVM
-  - Asp.Net Mvc on Mvc, Angular JS, Angular JS UI and Bootstrap
-  - Html 5 / Css 3 and Angular JS, Angular JS UI and Bootstrap (Visual Studio .jsproj) 
+Development teams are facing forever changing and increasing, and the wide range of and customers’ requirements across multiple platforms. And they are always pursuing faster and more efficiency solution.
 
-Visual Studio 2012 Pro and Windows 8.1 Pro are required to build and run all types of UI.
-Mandatory Visual Studio Tools you need:
-* Nuget: https://www.nuget.org/
-* Project Linker: https://visualstudiogallery.msdn.microsoft.com/273dbf44-55a1-4ac6-a1f3-0b9741587b9a
+It is a dream for all parties involved in software development that a developer can write cross-platform (Windows, Android, IOS/MacOS, …)applications in Single codebase:
 
-Please feel free email your .dbml/.edmx to ntierontime@gmail.com. A .zip file will email back to you with generated solution similar to Log4Net demo solution. It is promised that your .dbml/.edmx will be removed after .zip file is sent out. 
+* Project Customer
+* Project Decision Maker, e.g. business owners, project owners, etc.
+* Project Development team, e.g. Architect, Analyst, Developer, Tester, etc.
