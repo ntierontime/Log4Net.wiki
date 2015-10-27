@@ -28,7 +28,7 @@ Any new Technology is trying to reduce cost, improve performance. nTier On Time 
 nTier On Time is taking design/development burden and reducing design/coding efforts from **business decision makers, architects, project managers, analysts and developers， and all stakeholders**, help decision making, requirement, design and development team move faster.
 
 # When
-nTier On Time online solution generator can be used for concept-proof application, brand new applications development or modify existing applications.
+nTier On Time can be used for concept-proof application, brand new applications development or modify existing applications.
 
 nTier On Time can be used at any stages in a process of application development of any methodologies, e.g. Water Fall, Agile. A modifed Waterfall methodology is suggested.
 
@@ -43,16 +43,30 @@ When a new project started, the first phase is gather requirements. Usually, sim
 Business decision makers, analysts and developers can work together on the baseline solution, take screenshot, write down major requirements.
 
 ## Design Phase
+Architect, analysts and developer, sometimes decision makers also involved, working on generated baseline application, find out changes needed, update database structure, re-generate nTier On Time solution.Then review baseline application.
+
+Agile can be used in this phase, to help Design Phase faster
 
 ## Implementation Phase
 Architect can directly take nTier On Time solution structure and add projects when needed. 
-Developer can 
-  * work on web pages(e.g. Asp.Net Mvc) directly
-  * copy the web pages(e.g. Asp.Net Mvc) to a new project
+For projects, Developer can 
+  * create a new UI Applciation project with same structure/properties as generated UI Application project , 
+    - It is suggested for e.g., Asp.Net Mvc, WPF, Silverlight, Windows App Store, and Windows Phone projects.
     - use generated UI Applications as baseline application.
+  * use existing C# class library project.
+    - It is suggested for Non-UI projects.
+    - Add partial class files when you want to add/modify code to generated C# files.
 
-## Verification Phase
+For code files, Developer can 
+  * work on code files directly
+    - it is not suggested, because you database structure may changed, will means code files generated next time may overwrite existing files.
+  * copy the code files to a new project
+    - use generated UI Applications as baseline application.
+  * create a new partial class file for generated C# files 
+    - It is suggested for .cs files.
+  * create a new UI Applciation project with same structure/properties as generated UI Application project , 
+    - It is suggested for Asp.Net Mvc, WPF, Silverlight, Windows App Store, and Windows Phone projects.
+
 ## Maintenance Phase
-
-nTier On Time online solution generator will keep evolving, and support cross-platform applications development. So that companies can develop cross-platform applications in single codebase.
-
+When issues related to database structure:
+* Modify database structure, re-generate nTier On Time solution, and merge to existing production release.
