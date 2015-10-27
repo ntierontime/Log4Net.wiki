@@ -1,9 +1,9 @@
 # Table Of Content
 * [Home][Home]
+* [nTierOnTime Introduction][nTierOnTime-Introduction]
 * [Quick Start][QuickStart]
   - [Run Log4Net solution][RunLog4Netsolution]
   - [Request of Code Generation][RunLog4Netsolution]
-* [nTierOnTime Introduction][nTierOnTime-Introduction]
 * [Cross Platform][Single-Codebase-And-Cross-Platform]
 * [Programming Concept][Programming-Concept]
 * [Generated Apps][Generated-UI-Applications]
