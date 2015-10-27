@@ -1,6 +1,5 @@
 # Table Of Content
 * [Home][Home]
-* [nTierOnTime Introduction][nTierOnTime-Introduction]
 * [Quick Start][QuickStart]
   - [Run Log4Net solution][RunLog4Netsolution]
   - [Request of Code Generation][RequestofCodeGeneration]
@@ -9,6 +8,7 @@
   - [Programming Concept][Programming-Concept]
   - [Standardization][Standardization]
   - [Solution Structure][Solution-Structure]
+* [nTierOnTime Introduction][nTierOnTime-Introduction]
 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
