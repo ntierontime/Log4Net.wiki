@@ -16,9 +16,11 @@ It will generate all types of applications that will suit most based on your dat
 
 nTier On Time take advantage of Bottoms-Up + Template approach, which allows:
 * User define/design database structure, get "Linq to Sql classes" file, and submit to nTier On Time.
-  - Please refer [Request of Code Generation][RunLog4Netsolution]
-[RequestofCodeGeneration]:https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation
+  - Please refer [Request of Code Generation](https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation)
 * nTier On Time will generate the whole solution based on nTier On Time templates and user database structure. And send back to user.
+
+Generated Visual Studio projects are marked as Yellow on following chart:
+![](https://github.com/ntierontime/Documents/blob/master/Images/GeneratedCodeStructure.png)
 
 # Why
 Any new Technology is trying to reduce cost, improve performance. nTier On Time can reduce up to 90% development effors.
