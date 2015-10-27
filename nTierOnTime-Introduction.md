@@ -12,11 +12,12 @@ It is a dream for all parties involved in software development that a developer 
 # What
 **nTier On Time is a code generator with a Single Codebase solution  for cross-platform systems** with multiple User Interfaces and Service Interfaces.
 
-nTier On Time is taking design/development burden and reducing design/coding efforts from architects , analysts and developers. It will generate all types of applications that will suit most based on your database structure for now, and gradually make all application more and more configurable. You can deploy the baseline applications immediately.
+It will generate all types of applications that will suit most based on your database structure for now, and gradually make all application more and more configurable. You can deploy the baseline applications immediately.
 
 # To Whom
+Any new Technology is trying to reduce cost, improve performance.
+nTier On Time is taking design/development burden and reducing design/coding efforts from architects, project managers, analysts and developers, help requirement, design and development team move faster.
 
-nTier On Time online solution generator can be used by anybody with knowledge of databases(Sql Server for now), programming language(C# for now), e.g. project managers, architects, analysts and developers.
 
 # When
 nTier On Time online solution generator can be used at any stages in a process of application development of any methodologies, e.g. Water Fall, Agile.
