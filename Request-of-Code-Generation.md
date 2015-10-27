@@ -10,3 +10,4 @@ Please goto:
 # Step 2: Email .dbml file to ntierontime@gmail.com.
 
 # Step 3: Wait for zipped file in your email. 
+Or other approaches, e.g. ftp or Github.
