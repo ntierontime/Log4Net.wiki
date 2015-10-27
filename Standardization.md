@@ -4,9 +4,14 @@ One of the key roles of standardization in the workplace is that it creates rout
 
 With generated nTier On Time solution, 
 * Standardize Visual Studio solution Structure.
+  - nTier On Time Framework components, are provided in source code and licensed as MIT. No platform assembly(.dll) hack.
+  - 3rd Party Assemblies are available on Nuget, please [Nuget](https://www.nuget.org/)
 * Standardize SLA/KPI(Coming soon).
+  - Standardize Charting.
 * Standardize usage of Design Patterns.
-* Standardize External Services Interface.
-* Standardize C#/Javascript/Tsql/..., e.g. naming convention.
+* Standardize External Services Interface(Coming soon).
+* Standardize C#/Javascript/Tsql/..., 
+  - Standardize workflow structure.
+  - Standardize naming convention.
 
 ![](https://github.com/ntierontime/Documents/blob/master/Images/Standardization.png)
