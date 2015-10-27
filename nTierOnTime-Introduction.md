@@ -14,9 +14,34 @@ It is a dream for all parties involved in software development that a developer 
 
 It will generate all types of applications that will suit most based on your database structure for now, and gradually make all application more and more configurable. You can deploy the baseline applications immediately.
 
-# Why
+nTier On Time take advantage of Bottoms-Up + Template approach, which allows:
+* User define/design database structure, get "Linq to Sql classes" file, and submit to nTier On Time.
+  - Please refer [Request of Code Generation][RunLog4Netsolution]
+[RequestofCodeGeneration]:https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation
+* nTier On Time will generate the whole solution based on nTier On Time templates and user database structure. And send back to user.
 
+# Why
+Any new Technology is trying to reduce cost, improve performance. nTier On Time can reduce up to 90% development effors.
 ![](https://github.com/ntierontime/Documents/blob/master/Images/CostComparison_CodeGeneration.png)
+
+# To Whom
+nTier On Time is taking design/development burden and reducing design/coding efforts from **business decision makers, architects, project managers, analysts and developers， and all stakeholders**, help decision making, requirement, design and development team move faster.
+
+# When
+Customers always smarter than a service provider.
+
+nTier On Time online solution generator can be used for concept-proof application, brand new applications development or modify existing applications.
+
+nTier On Time online solution generator can be used at any stages in a process of application development of any methodologies, e.g. Water Fall, Agile. A modifed Waterfall methodology is suggested.
+
+![](https://github.com/ntierontime/Documents/blob/master/Images/ModifiedWaterfallMethdology.png)
+
+Some standard use cases are suggested by nTier On Time but not limit to:
+
+## Requirement Phase
+
+nTier On Time online solution generator will keep evolving, and support cross-platform applications development. So that companies can develop cross-platform applications in single codebase.
+
 
 nTier On Time online solution generator is a cross-applications/cross-platform source code generator, which  can generate Single Codebase using latest C# technologies
 * Providing a set of re-usable cross-platform projects.
@@ -30,14 +55,3 @@ nTier On Time online solution generator is a cross-applications/cross-platform s
   - Presentation Layer
 
 nTier On Time online solution generator can (yellow blocks) or going to  generate all components/projects list in following chart for all types of applications. 
-# To Whom
-Any new Technology is trying to reduce cost, improve performance.
-
-nTier On Time is taking design/development burden and reducing design/coding efforts from **business decision makers, architects, project managers, analysts and developers， and all stakeholders**, help decision making, requirement, design and development team move faster.
-
-# When
-nTier On Time online solution generator can be used at any stages in a process of application development of any methodologies, e.g. Water Fall, Agile.
-
-nTier On Time online solution generator can be used for concept-proof application, brand new applications development or modify existing applications.
-
-nTier On Time online solution generator will keep evolving, and support cross-platform applications development. So that companies can develop cross-platform applications in single codebase.
