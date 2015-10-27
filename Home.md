@@ -5,7 +5,7 @@ Architecture and coding Details are described in Github wiki:
 
 https://github.com/ntierontime/Log4Net/wiki
 
-All code files, project files, solution files are under MIT licence.
+All code files, project files, solution files are under **MIT** licence.
 
 nTier On Time is developing a code generator with a Single Codebase solution  for cross-platform systems, which is taking .dbml(Linq To Sql) and/or .edmx(Entity Framework) file as input, generates:
 
