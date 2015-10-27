@@ -14,18 +14,6 @@ It is a dream for all parties involved in software development that a developer 
 
 It will generate all types of applications that will suit most based on your database structure for now, and gradually make all application more and more configurable. You can deploy the baseline applications immediately.
 
-# To Whom
-Any new Technology is trying to reduce cost, improve performance.
-nTier On Time is taking design/development burden and reducing design/coding efforts from architects, project managers, analysts and developers, help requirement, design and development team move faster.
-
-
-# When
-nTier On Time online solution generator can be used at any stages in a process of application development of any methodologies, e.g. Water Fall, Agile.
-
-nTier On Time online solution generator can be used for concept-proof application, brand new applications development or modify existing applications.
-
-nTier On Time online solution generator will keep evolving, and support cross-platform applications development. So that companies can develop cross-platform applications in single codebase.
-
 # Why
 
 nTier On Time online solution generator is a cross-applications/cross-platform source code generator, which  can generate Single Codebase using latest C# technologies
@@ -40,3 +28,14 @@ nTier On Time online solution generator is a cross-applications/cross-platform s
   - Presentation Layer
 
 nTier On Time online solution generator can (yellow blocks) or going to  generate all components/projects list in following chart for all types of applications. 
+# To Whom
+Any new Technology is trying to reduce cost, improve performance.
+
+nTier On Time is taking design/development burden and reducing design/coding efforts from **business decision makers, architects, project managers, analysts and developers， and all stakeholders**, help decision making, requirement, design and development team move faster.
+
+# When
+nTier On Time online solution generator can be used at any stages in a process of application development of any methodologies, e.g. Water Fall, Agile.
+
+nTier On Time online solution generator can be used for concept-proof application, brand new applications development or modify existing applications.
+
+nTier On Time online solution generator will keep evolving, and support cross-platform applications development. So that companies can develop cross-platform applications in single codebase.
