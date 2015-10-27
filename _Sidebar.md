@@ -11,7 +11,7 @@
 * [nTierOnTime Introduction][nTierOnTime-Introduction]
   - [Naming Convention][Naming-Convention]
     + [Framework Projects][Framework-Projects]
-
+    + [Generated Projects][Generated-Projects]
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
 [RequestofCodeGeneration]:https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation
@@ -24,3 +24,4 @@
 [Solution-Structure]: https://github.com/ntierontime/Log4Net/wiki/Solution-Structure
 [Naming-Convention]: https://github.com/ntierontime/Log4Net/wiki/Naming-Convention
 [Framework-Projects]: https://github.com/ntierontime/Log4Net/wiki/Framework-Projects
+[Generated-Projects]: https://github.com/ntierontime/Log4Net/wiki/Generated-Projects
