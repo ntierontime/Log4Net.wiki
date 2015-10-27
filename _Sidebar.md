@@ -4,7 +4,7 @@
   - [Request of Code Generation][RunLog4Netsolution]
 * [Introduction][home]
   - [Cross Platform][Single-Codebase-And-Cross-Platform]
-  - [Programming Concept][Programming-Concept-Review]
+  - [Programming Concept][Programming-Concept]
 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
