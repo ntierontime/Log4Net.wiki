@@ -4,7 +4,7 @@
 * [Quick Start][QuickStart]
   - [Run Log4Net solution][RunLog4Netsolution]
   - [Request of Code Generation][RequestofCodeGeneration]
-* [Generated UI Apps][Generated-UI-Applications]
+  - [Generated UI Apps][Generated-UI-Applications]
 * [Cross Platform][Single-Codebase-And-Cross-Platform]
   - [Programming Concept][Programming-Concept]
 
