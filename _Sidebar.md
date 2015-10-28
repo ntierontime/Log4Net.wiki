@@ -14,6 +14,8 @@
     + [Generated Projects][Generated-Projects]
     + [Cross Cutting][Cross-Cutting]
     + [UI Layer Projects][UI-Layer-Projects]
+
+* [Multiple Target Platforms][Multiple-Target-Platforms]
     + [VS Solution Folder] [Visual-Studio-Solution-Folder]
     + [Linked Projects][Linked-Projects] 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
@@ -33,3 +35,4 @@
 [UI-Layer-Projects]:https://github.com/ntierontime/Log4Net/wiki/UI-Layer-Projects
 [Visual-Studio-Solution-Folder]: https://github.com/ntierontime/Log4Net/wiki/Visual-Studio-Solution-Folder
 [Linked-Projects]: https://github.com/ntierontime/Log4Net/wiki/Linked-Projects
+[Multiple-Target-Platforms]: https://github.com/ntierontime/Log4Net/wiki/Multiple-Target-Platforms
