@@ -36,3 +36,4 @@
 [Visual-Studio-Solution-Folder]: https://github.com/ntierontime/Log4Net/wiki/Visual-Studio-Solution-Folder
 [Linked-Projects]: https://github.com/ntierontime/Log4Net/wiki/Linked-Projects
 [Multiple-Target-Platforms]: https://github.com/ntierontime/Log4Net/wiki/Multiple-Target-Platforms
+[Pre-Processor]: https://github.com/ntierontime/Log4Net/wiki/Pre-Processor
