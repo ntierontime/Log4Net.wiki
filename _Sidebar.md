@@ -15,7 +15,7 @@
     + [Cross Cutting][Cross-Cutting]
     + [UI Layer Projects][UI-Layer-Projects]
     + [VS Solution Folder] [Visual-Studio-Solution-Folder]
-
+    + [Linked Projects][Linked-Projects] 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
 [RequestofCodeGeneration]:https://github.com/ntierontime/Log4Net/wiki/Request-of-Code-Generation
@@ -32,3 +32,4 @@
 [Cross-Cutting]:https://github.com/ntierontime/Log4Net/wiki/Cross-Cutting
 [UI-Layer-Projects]:https://github.com/ntierontime/Log4Net/wiki/UI-Layer-Projects
 [Visual-Studio-Solution-Folder]: https://github.com/ntierontime/Log4Net/wiki/Visual-Studio-Solution-Folder
+[Linked-Projects]: https://github.com/ntierontime/Log4Net/wiki/Linked-Projects
