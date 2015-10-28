@@ -18,7 +18,7 @@
     + [VS Solution Folder] [Visual-Studio-Solution-Folder]
     + [Linked Projects][Linked-Projects] 
     + [Pre-Processor][Pre-Processor]
-  -[Separation of Concerns][Separation-of-Concerns]
+  - [Separation of Concerns][Separation-of-Concerns]
 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
