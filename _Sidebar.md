@@ -18,6 +18,7 @@
     + [VS Solution Folder] [Visual-Studio-Solution-Folder]
     + [Linked Projects][Linked-Projects] 
     + [Pre-Processor][Pre-Processor]
+  -[Separation of Concerns][Separation-of-Concerns]
 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
@@ -38,3 +39,4 @@
 [Linked-Projects]: https://github.com/ntierontime/Log4Net/wiki/Linked-Projects
 [Multiple-Target-Platforms]: https://github.com/ntierontime/Log4Net/wiki/Multiple-Target-Platforms
 [Pre-Processor]: https://github.com/ntierontime/Log4Net/wiki/Pre-Processor
+[Separation-of-Concerns]:https://github.com/ntierontime/Log4Net/wiki/Separation-of-Concerns
