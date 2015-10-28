@@ -1,3 +1,7 @@
+Primary .Net Platform is the primary project which will physically contain C# source code files.
+
+The following list gave us an idea on C# source files in which primary project is linked to other target platforms.
+
 | Map Id | Project Name | Solution Folder | Primary .Net Platform | Silverlight | Windows App Store | Windows Phone |
 | :----- |:----| :------------| :----- |:----| :------------|:------------|
 | 1.A.1. | Framework | Frameworks | √ | √ | √ | √
