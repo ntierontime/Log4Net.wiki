@@ -14,7 +14,7 @@
     + [Generated Projects][Generated-Projects]
     + [Cross Cutting][Cross-Cutting]
     + [UI Layer Projects][UI-Layer-Projects]
-* [Multiple Target Platforms][Multiple-Target-Platforms]
+ - [Multiple Target Platforms][Multiple-Target-Platforms]
     + [VS Solution Folder] [Visual-Studio-Solution-Folder]
     + [Linked Projects][Linked-Projects] 
 
