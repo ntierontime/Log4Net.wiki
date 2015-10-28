@@ -1,4 +1,10 @@
-We are using Project Linker to share code files among projects and Pre-Processor to tell compiler to either compile or not comile a code snippet in code file to:
+The generated nTier On Time solution supports 4 platforms:
+* .Net platform on computers
+* Silverlight
+* Windows App Store
+* Windows Phones
+
+nTier On Time are using Project Linker to share code files among projects and Pre-Processor to tell compiler to either compile or not compile a code snippet in code file to:
 * Project Linker is used if a project is going to compile in other target platform.
   - The primary target platform is always .Net framework on Windows
     + e.g. primary project name is A.B.csproj
