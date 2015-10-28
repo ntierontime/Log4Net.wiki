@@ -1,6 +1,6 @@
 | Map Id | Project Name | Solution Folder | Primary .Net Platform | Silverlight | Windows App Store | Windows Phone |
 | :----- |:----| :------------| :----- |:----| :------------|:------------|
-| 1.A.1. | Framework | Frameworks | v | v | v | v
+| 1.A.1. | Framework | Frameworks | √ | v | v | v
 | 1.A.1. | Framework.DAL | Frameworks | v |  |  | 
 | 1.A.1. | Framework.LinqDAL | Frameworks | v |  |  | 
 | 1.A.2. | Framework.Resources | Frameworks | v | v | v | v
