@@ -14,11 +14,11 @@ nTier On Time is developing a code generator with a Single Codebase solution  fo
 * SOA architecture: WCF to support RESTFul, WebApi to support RESTFul Xml and JSON result.
 * UI and Design Pattern Currently Generated:
   - [Asp.Net Mvc on Mvc, JQuery, KnockoutJs](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Rasor)
-  - Asp.Net Web Form Application on MVP
-  - WPF desktop application on MVVM
-  - Windows App Store on MVVM
-  - Windows Phone 7/8 on MVVM
-  - Silverlight on MVVM
+  - [Asp.Net Web Form Application on MVP](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/WebFormApp)
+  - [WPF desktop application on MVVM](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WPF4App)
+  - [Windows App Store on MVVM](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WinStoreApp)
+  - [Windows Phone 7/8 on MVVM](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App)
+  - [Silverlight on MVVM](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/SL5App)
 * UI and Design Pattern working in progress:
   - PhoneGap/Cordova with Angular JS, Angular JS UI and Bootstrap on Mvc/Mvw.
   - IOS Native Mobile App on MVVM, Xamarin
