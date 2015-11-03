@@ -20,4 +20,4 @@ nTier On Time has solutions for these cons:
  5. No vendor assemblies.
  6. You have a [n-Tier architecture](https://github.com/ntierontime/Log4Net)
  7. You have Ioc/DI for Data Access Layer and Business Logic Layer
- 8. You can always change any code files.
+ 8. You can always add new code.
