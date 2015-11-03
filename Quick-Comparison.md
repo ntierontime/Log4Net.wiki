@@ -22,6 +22,6 @@ nTier On Time has solutions for these cons:
  6. You have a [n-Tier architecture](https://github.com/ntierontime/Log4Net)
  7. You have Ioc/DI for Data Access Layer and Business Logic Layer. 
   - You can switch Data Access Layer, between Entity Framework or Linq To Sql, when an application starting.
-  - You can switch Business Logic Layer, between Common Business Logic Layer or Wcf Client, using [Business Logic Layer IoC](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/CommonBLLIoC), when an application starting.
+  - You can switch Business Logic Layer, between Common Business Logic Layer or Wcf Client, used [Business Logic Layer IoC](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/CommonBLLIoC) and resolved by a [factory class](https://github.com/ntierontime/Log4Net/blob/master/Log4Net/Core/WcfContracts/IBusinessLogicLayerFactory.cs) which initialized when an application starting, e.g. in [Asp.Net Mvc](https://github.com/ntierontime/Log4Net/blob/master/Log4Net/UI/Web/AspNetMvc40Common/MvcApplication.cs).
  8. [Wcf](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Wcf/WcfWebApp) and [WebApi](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Controller/ApiControllers) are available.
  9. You can always add new code, all classes are partial. You can add your code either in new partial class files, or extension methods.
