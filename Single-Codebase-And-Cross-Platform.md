@@ -15,13 +15,15 @@ Front-end and back-end are terms used to characterize program interfaces and ser
 A "back-end" application or program serves indirectly in support of the front-end services, usually by being closer to the required resource or having the capability to communicate with the required resource, e.g. databases.
 
 In n-Tier architecture, a "back-end" application includes Data Layer, Business Layer and Services Layer. Abstract efforts can be applied to these layers, e.g. IoC (Inversion of Control) 
-* Allow different data access technologies in Data Layer, e.g. [Linq to Sql](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/LinqDAL), [EntityFramework](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/EntityFrameworkDAL), etc.
-* Allow different service interface technologies in Service Layer, e.g. [SOAP and/or RESTful using Wcf](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Wcf/WcfWebApp), [Xml/JSON using WebApi](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Controller/ApiControllers), etc.
 
+* Allow different data access technologies in Data Layer, e.g. [Linq to Sql](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/LinqDAL), [EntityFramework](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/EntityFrameworkDAL), etc.
+
+* Allow different service interface technologies in Service Layer, e.g. [SOAP and/or RESTful using Wcf](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Wcf/WcfWebApp), [Xml/JSON using WebApi](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Controller/ApiControllers), etc.
 [Mobile applications and Game applications](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App) are connecting to remote backend server via web services to access data sources, either SOAP or RESTful.
 
 Web and desktop applications can connect to backend either directly to database or remotely via web services.
 Most of backend code can be re-use in Single Codebase by Single Language C\#. Service Layer may need different markup, e.g. [Wcf](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Wcf/WcfWebApp) and/or [WebApi](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Controller/ApiControllers)
+
 
 ## Multiple Frontend Markup Languages
 Frontend applications is Presentation Layer in n-Tier architecture, which separate into User Interface Components and Presentation Logic Components. 
