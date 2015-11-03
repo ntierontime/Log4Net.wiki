@@ -17,7 +17,7 @@ nTier On Time has solutions for these cons:
  1. You have [Asp.Net MVC](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Rasor), [WPF](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WPF4App), [Silverlight](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/SL5App), [Windows App Store](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WinStoreApp), and [Windows Phone](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App).
  2. No designer.
  3. You have [Linq To Sql](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/LinqDAL) and [Entity Framework](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/EntityFrameworkDAL) available.
- 4. Cross-platform and Developer can reuse code Asp.Net MVC, WPF, Silverlight, Windows App Store, Windows Phone, esp. XAMLs.
+ 4. Cross-platform and Single Codebase, so that Developer can reuse code Asp.Net MVC, WPF, Silverlight, Windows App Store, Windows Phone, esp. XAMLs.
  5. No vendor assemblies. All vendor codes available in Frameworks namespace in source file.
  6. You have a [n-Tier architecture](https://github.com/ntierontime/Log4Net)
  7. You have Ioc/DI for Data Access Layer and Business Logic Layer. 
