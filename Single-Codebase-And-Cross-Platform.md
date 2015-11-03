@@ -15,19 +15,18 @@ Front-end and back-end are terms used to characterize program interfaces and ser
 A "back-end" application or program serves indirectly in support of the front-end services, usually by being closer to the required resource or having the capability to communicate with the required resource, e.g. databases.
 
 In n-Tier architecture, a "back-end" application includes Data Layer, Business Layer and Services Layer. Abstract efforts can be applied to these layers, e.g. IoC (Inversion of Control) 
-* Allow different data access technologies in Data Layer, e.g. Linq to Sql, EntityFramework, ADO.Net, etc.
-* Allow different workflow logic technologies  in Business  Layer, e.g. Windows Workflow Foundation, etc.
-* Allow different service interface technologies in Service Layer, e.g. SOAP and/or RESTful, Xml/JSON, etc.
+* Allow different data access technologies in Data Layer, e.g. [Linq to Sql](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/LinqDAL), [EntityFramework](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/EntityFrameworkDAL), etc.
+* Allow different service interface technologies in Service Layer, e.g. [SOAP and/or RESTful using Wcf](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Wcf/WcfWebApp), [Xml/JSON using WebApi](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Controller/ApiControllers), etc.
 
-Mobile applications and Game applications are connecting to remote backend server via web services to access data sources, either SOAP or RESTful.
+[Mobile applications and Game applications](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App) are connecting to remote backend server via web services to access data sources, either SOAP or RESTful.
 
 Web and desktop applications can connect to backend either directly to database or remotely via web services.
-Most of backend code can be re-use in Single Codebase by Single Language C\#. Service Layer may need different markup, e.g. Wcf and/or Asp.Net web services
+Most of backend code can be re-use in Single Codebase by Single Language C\#. Service Layer may need different markup, e.g. [Wcf](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Wcf/WcfWebApp) and/or [WebApi](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Controller/ApiControllers)
 
 ## Multiple Frontend Markup Languages
 Frontend applications is Presentation Layer in n-Tier architecture, which separate into User Interface Components and Presentation Logic Components. 
 
-A lot of technologies are used in web, mobile, desktop and game User Interface applications development, e.g. Html, Css, Javascript, Asp.Net Web Form markup, Asp.Net Mvc markup/syntax, Xaml, or C\# code, etc.
+A lot of technologies are used in web, mobile, desktop and game User Interface applications development, e.g. Html, Css, Javascript, [Asp.Net Mvc markup/syntax](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Rasor), [Asp.Net Web Form markup](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/WebFormApp), [Xaml for WPF](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WPF4App), [Xaml for Windows Phone](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App), [Xaml for Windows App Store](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WinStoreApp), [Xaml for Silverlight](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/SL5App), or C\# code, etc.
 
 And best practices of user experience also vary across different types of applications:
 * Touch screen of Mobile applications.
