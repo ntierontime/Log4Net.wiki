@@ -28,7 +28,11 @@ Most of backend code can be re-use in Single Codebase by Single Language C\#. Se
 ## Multiple Frontend Markup Languages
 Frontend applications is Presentation Layer in n-Tier architecture, which separate into User Interface Components and Presentation Logic Components. 
 
-A lot of technologies are used in web, mobile, desktop and game User Interface applications development, e.g. Html, Css, Javascript, [Asp.Net Mvc markup/syntax](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Rasor), [Asp.Net Web Form markup](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/WebFormApp), [Xaml for WPF](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WPF4App), [Xaml for Windows Phone](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App), [Xaml for Windows App Store](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WinStoreApp), [Xaml for Silverlight](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/SL5App), or C\# code, etc.
+A lot of technologies are used in web, mobile, desktop and game User Interface applications development, e.g. 
+  * Html, Css, Javascript, 
+  * [Asp.Net Mvc markup/syntax](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Rasor), [Asp.Net Web Form markup](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/WebFormApp), 
+  * [Xaml for WPF](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WPF4App), [Xaml for Windows Phone](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App), [Xaml for Windows App Store](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WinStoreApp), [Xaml for Silverlight](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/SL5App), 
+  * or C\# code, etc.
 
 And best practices of user experience also vary across different types of applications:
 * Touch screen of Mobile applications.
