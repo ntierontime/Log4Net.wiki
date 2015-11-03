@@ -3,7 +3,8 @@ A demo Visual Studio 2012 Solution for Single Codebase And Cross-Platform with f
 
 Architecture and coding Details are described in Github wiki:
 
-https://github.com/ntierontime/Log4Net/wiki
+Starter Demo: https://github.com/ntierontime/Log4Net/wiki
+Intermediate Demo: https://github.com/ntierontime/MSBuildLogsExtended
 
 All code files, project files, solution files are under **MIT** licence.
 
