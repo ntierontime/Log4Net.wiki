@@ -29,7 +29,8 @@ nTier On Time is developing a code generator with a Single Codebase solution  fo
   - Asp.Net Mvc on Mvc, Angular JS, Angular JS UI and Bootstrap
   - Html 5 / Css 3 and Angular JS, Angular JS UI and Bootstrap (Visual Studio .jsproj) 
 
-Visual Studio 2012 Pro and Windows 8.1 Pro are required to build and run all types of UI.
+Visual Studio 2012 + Pro and Windows 8.1 + Pro are required to build and run all types of UI.
 Mandatory Visual Studio Tools you need:
 * Nuget: https://www.nuget.org/
 * Project Linker: https://visualstudiogallery.msdn.microsoft.com/273dbf44-55a1-4ac6-a1f3-0b9741587b9a
+* Target Framework Migrator: https://visualstudiogallery.msdn.microsoft.com/47bded90-80d8-42af-bc35-4736fdd8cd13
