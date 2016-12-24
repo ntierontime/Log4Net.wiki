@@ -1,10 +1,10 @@
 A workspace is 
-1. 1. a Asp.Net MVC Web page
-1. 1. a WPF Form on Windows Desktop
-1. 1. a WPF Form on Universal Windows Platform (UWP)
-1. 1. a Windows Phone/Windows Mobile Form
-1. 1. an Android App Form
-1. 1. an IOS App Form
+* 1. a Asp.Net MVC Web page
+* 2. a WPF Form on Windows Desktop
+* 3. a WPF Form on Universal Windows Platform (UWP)
+* 4. a Windows Phone/Windows Mobile Form
+* 5. an Android App Form
+* 6. an IOS App Form
 
 An entity refers to a table in database.
 
