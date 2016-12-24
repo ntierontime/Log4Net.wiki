@@ -20,5 +20,5 @@ The following popular workspaces is defined:
 * 3.1. This entity.
 * 3.2. Cascading entities foreign key reference from this entity.
 * 3.3. Lists of entities directly reference to this entity.
-* 3.4. Lists entities reference to this entity through a relation table/entity.
+* 3.4. Lists of entities reference to this entity through a relation table/entity.
 * 4. **Customized Entity Update** workspace, with customized property list.
