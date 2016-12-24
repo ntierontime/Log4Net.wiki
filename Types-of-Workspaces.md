@@ -17,7 +17,7 @@ The following popular workspaces is defined:
 * 2.4. **Delete Entity**.
 * 2.4. **Import Entities** from a file.
 * 3. A **Full Details** workspace of one entity.
-* 3.1. This entity.
+* 3.1. Key Information of this entity.
 * 3.2. Cascading entities foreign key reference from this entity.
 * 3.3. Lists of entities directly reference to this entity.
 * 3.4. Lists of entities reference to this entity through a relation table/entity.
