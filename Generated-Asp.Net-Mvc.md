@@ -9,3 +9,7 @@ Generated Asp.Net Mvc utilizing
 * Log4net 2.0.5
 
 Generated Workspaces
+
+Mobile Support
+Bootstrap responsive
+Glyphicon
