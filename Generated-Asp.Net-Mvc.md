@@ -7,3 +7,5 @@ Generated Asp.Net Mvc utilizing
 * Bootstrap 3.3.7
 * KnockoutJS 3.4.0
 * Log4net 2.0.5
+
+Generated Workspaces
