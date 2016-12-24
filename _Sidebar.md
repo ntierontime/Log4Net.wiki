@@ -21,6 +21,7 @@
     + [Linked Projects][Linked-Projects] 
     + [Pre-Processor][Pre-Processor]
   - [Separation of Concerns][Separation-of-Concerns]
+* [Generated Asp.Net Mvc][Generated-Asp.Net-Mvc]
 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
 [RunLog4Netsolution]:https://github.com/ntierontime/Log4Net/wiki/Run-Log4Net-solution
@@ -44,4 +45,4 @@
 [Pre-Processor]: https://github.com/ntierontime/Log4Net/wiki/Pre-Processor
 [Separation-of-Concerns]:https://github.com/ntierontime/Log4Net/wiki/Separation-of-Concerns
 [Quick-Comparison]:https://github.com/ntierontime/Log4Net/wiki/Quick-Comparison
-
+[Generated-Asp.Net-Mvc]:https://github.com/ntierontime/Log4Net/wiki/Generated-Asp.Net-Mvc
