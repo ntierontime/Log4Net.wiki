@@ -5,6 +5,7 @@
   - [Run Log4Net solution][RunLog4Netsolution]
   - [Request of Code Generation][RequestofCodeGeneration]
   - [Generated UI Apps][Generated-UI-Applications]
+  - [Types of Workspaces][Types-of-Workspaces]
 * [Cross Platform][Single-Codebase-And-Cross-Platform]
   - [Programming Concept][Programming-Concept]
   - [Standardization][Standardization]
@@ -29,6 +30,7 @@
 [Programming-Concept]: https://github.com/ntierontime/Log4Net/wiki/Programming-Concept
 [Single-Codebase-And-Cross-Platform]: https://github.com/ntierontime/Log4Net/wiki/Single-Codebase-And-Cross-Platform
 [Generated-UI-Applications]: https://github.com/ntierontime/Log4Net/wiki/Generated-UI-Applications
+[Types-of-Workspaces]:https://github.com/ntierontime/Log4Net/wiki/Types-of-Workspaces
 [Standardization]: https://github.com/ntierontime/Log4Net/wiki/Standardization
 [Solution-Structure]: https://github.com/ntierontime/Log4Net/wiki/Solution-Structure
 [Naming-Convention]: https://github.com/ntierontime/Log4Net/wiki/Naming-Convention
@@ -42,3 +44,4 @@
 [Pre-Processor]: https://github.com/ntierontime/Log4Net/wiki/Pre-Processor
 [Separation-of-Concerns]:https://github.com/ntierontime/Log4Net/wiki/Separation-of-Concerns
 [Quick-Comparison]:https://github.com/ntierontime/Log4Net/wiki/Quick-Comparison
+
