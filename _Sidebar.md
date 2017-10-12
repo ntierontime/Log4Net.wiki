@@ -3,7 +3,6 @@
   - [Quick Comparison][Quick-Comparison]
 * [Quick Start][QuickStart]
   - [Run MSBuildExtensionPack solution][Run-MSBuildExtensionPack-solution]
-  - [Request of Code Generation][RequestofCodeGeneration]
   - [Generated UI Apps][Generated-UI-Applications]
   - [Types of Workspaces][Types-of-Workspaces]
 * [Cross Platform][Single-Codebase-And-Cross-Platform]
