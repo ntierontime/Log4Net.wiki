@@ -2,7 +2,7 @@
 * [Home][Home]
   - [Quick Comparison][Quick-Comparison]
 * [Quick Start][QuickStart]
-  - [Run MSBuildExtensionPack solution][RunLog4Netsolution]
+  - [Run MSBuildExtensionPack solution][RunMSBuildExtensionPacksolution]
   - [Request of Code Generation][RequestofCodeGeneration]
   - [Generated UI Apps][Generated-UI-Applications]
   - [Types of Workspaces][Types-of-Workspaces]
