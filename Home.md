@@ -3,9 +3,9 @@ A demo Visual Studio 2012 Solution for Single Codebase And Cross-Platform with f
 
 Architecture and coding Details are described in Github wiki:
 
-Starter Demo: https://github.com/ntierontime/Log4Net/wiki
+Starter level Demo: https://github.com/ntierontime/Log4Net/wiki
 
-Intermediate Demo: https://github.com/ntierontime/MSBuildLogsExtended
+Intermediate level Demo: https://github.com/ntierontime/MSBuildExtensionPack
 
 All code files, project files, solution files are under **MIT** licence.
 
@@ -15,12 +15,11 @@ nTier On Time is developing a code generator with a Single Codebase solution  fo
 * n-Tier architecture: Data Access Layer, Business Layer, Service Layer and Presentation Layer.
 * SOA architecture: WCF to support RESTFul, WebApi to support RESTFul Xml and JSON result.
 * UI and Design Pattern Currently Generated:
-  - [Asp.Net Mvc on Mvc, JQuery, KnockoutJs](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Rasor)
-  - [Asp.Net Web Form Application on MVP](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/WebFormApp)
-  - [WPF desktop application on MVVM](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WPF4App)
-  - [Windows App Store on MVVM](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WinStoreApp)
-  - [Windows Phone 7/8 on MVVM](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App)
-  - [Silverlight on MVVM](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/SL5App)
+  - [Asp.Net Mvc on Mvc, JQuery, KnockoutJs](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/Web/AspNetMvc40Rasor)
+  - [WPF desktop application on MVVM](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/WPF4App)
+  - [Android Mobile App on MVVM](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/AndroidApp)
+  - [IOs Mobile App on MVVM](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/IOSApp)
+  - [Universal Windows Mobile App on MVVM](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/UWPApp)
 * UI and Design Pattern working in progress:
   - PhoneGap/Cordova with Angular JS, Angular JS UI and Bootstrap on Mvc/Mvw.
   - IOS Native Mobile App on MVVM, Xamarin
@@ -29,7 +28,7 @@ nTier On Time is developing a code generator with a Single Codebase solution  fo
   - Asp.Net Mvc on Mvc, Angular JS, Angular JS UI and Bootstrap
   - Html 5 / Css 3 and Angular JS, Angular JS UI and Bootstrap (Visual Studio .jsproj) 
 
-Visual Studio 2012 + Pro and Windows 8.1 + Pro are required to build and run all types of UI.
+Visual Studio 2015 + Pro and Windows 10 + Pro are required to build and run all types of UI.
 Mandatory Visual Studio Tools you need:
 * Nuget: https://www.nuget.org/
 * Project Linker: https://visualstudiogallery.msdn.microsoft.com/273dbf44-55a1-4ac6-a1f3-0b9741587b9a
