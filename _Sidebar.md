@@ -2,7 +2,7 @@
 * [Home][Home]
   - [Quick Comparison][Quick-Comparison]
 * [Quick Start][QuickStart]
-  - [Run Visual Studio Solution][Run Visual Studio Solution]
+  - [Run Visual Studio Solution](https://github.com/ntierontime/Log4Net/wiki/Run-Visual-Studio-Solution)
   - [Generated UI Apps][Generated-UI-Applications]
   - [Types of Workspaces][Types-of-Workspaces]
 * [Cross Platform][Single-Codebase-And-Cross-Platform]
