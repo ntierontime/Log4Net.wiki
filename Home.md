@@ -1,5 +1,5 @@
-# Visual Studio Log4Net solution for Single Codebase And Cross-Platform.
-A demo Visual Studio 2012 Solution for Single Codebase And Cross-Platform with following applications: Asp.Net Mvc, Asp.Net Web Form, WPF, Windows Phone, Windows App Store, Silverlight.
+# Visual Studio MSBuildExtensionPack solution for Single Codebase And Cross-Platform.
+A demo Visual Studio 2015 Solution for Single Codebase And Cross-Platform with following applications: Asp.Net Mvc, Xamarin Mobile App(Android/IOs/UWP), WPF.
 
 Architecture and coding Details are described in Github wiki:
   https://github.com/ntierontime/Log4Net/wiki
@@ -8,7 +8,7 @@ Intermediate level Demo: https://github.com/ntierontime/MSBuildExtensionPack
 
 All code files, project files, solution files are under **MIT** licence.
 
-nTier On Time is developing a code generator with a Single Codebase solution  for cross-platform systems, which is taking .dbml(Linq To Sql) and/or .edmx(Entity Framework) file as input, generates:
+nTier On Time is developing a code generator with a Single Codebase solution  for cross-platform systems, which is taking .dbml(Linq To Sql) generates:
 
 * a full Visual Studio solution with all projects and linked projects for Single Codebase cross-platform systems.
 * n-Tier architecture: Data Access Layer, Business Layer, Service Layer and Presentation Layer.
