@@ -16,22 +16,22 @@ A "back-end" application or program serves indirectly in support of the front-en
 
 In n-Tier architecture, a "back-end" application includes Data Layer, Business Layer and Services Layer. Abstract efforts can be applied to these layers, e.g. IoC (Inversion of Control) 
 
-* Allow different data access technologies in Data Layer, e.g. [Linq to Sql](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/LinqDAL), [EntityFramework](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/EntityFrameworkDAL), etc.
+* Allow different data access technologies in Data Layer, e.g. [Entity Framework 6.1.3 Code First](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/Core/EntityFrameworkDALV6CodeFirst), [Entity Framework 6.1.3 Model First](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Core/EntityFramework6DAL), etc.
 
-* Allow different service interface technologies in Service Layer, e.g. [SOAP and/or RESTful using Wcf](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Wcf/WcfWebApp), [Xml/JSON using WebApi](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Controller/ApiControllers), etc.
-[Mobile applications and Game applications](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App) are connecting to remote backend server via web services to access data sources, either SOAP or RESTful.
+* Allow different service interface technologies in Service Layer, e.g. [RESTful using Wcf](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/Wcf/WcfWebApp), [Xml/JSON using WebApi 2](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/Web/AspNetMvc40ApiController) hosted in [Asp.Net Mvc](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/Web/AspNetMvc40Rasor), etc.
+[Xamarin.Forms 2.4 and Mobile applications and Game applications](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/Shared.X/XamarinForms.X) and [Android Mobile App](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/AndroidApp), [IOs Mobile App](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/IOSApp) and [Universal Windows Mobile App on MVVM](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/UWPApp)
+are connecting to WebApi 2 to access data sources.
 
 Web and desktop applications can connect to backend either directly to database or remotely via web services.
-Most of backend code can be re-use in Single Codebase by Single Language C\#. Service Layer may need different markup, e.g. [Wcf](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/Wcf/WcfWebApp) and/or [WebApi](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Controller/ApiControllers)
-
+Most of backend code can be re-use in Single Codebase by Single Language C\#. Service Layer may need different markup, e.g. [Wcf](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/Wcf/WcfWebApp), [Xml/JSON using WebApi 2](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/Web/AspNetMvc40ApiController) hosted in [Asp.Net Mvc](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/Web/AspNetMvc40Rasor)
 
 ## Multiple Frontend Markup Languages
 Frontend applications is Presentation Layer in n-Tier architecture, which separate into User Interface Components and Presentation Logic Components. 
 
 A lot of technologies are used in web, mobile, desktop and game User Interface applications development, e.g. 
   * Html, Css, Javascript, 
-  * [Asp.Net Mvc markup/syntax](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/AspNetMvc40Rasor), [Asp.Net Web Form markup](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/Web/WebFormApp), 
-  * [Xaml for WPF](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WPF4App), [Xaml for Windows Phone](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WP71App), [Xaml for Windows App Store](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/WinStoreApp), [Xaml for Silverlight](https://github.com/ntierontime/Log4Net/tree/master/Log4Net/UI/MVVMLight/SL5App), 
+  * [Asp.Net Mvc markup/syntax](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/Web/AspNetMvc40Rasor), 
+  * [Xaml for WPF](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/WPF4App), [Xaml for Xamarin.Forms](https://github.com/ntierontime/MSBuildExtensionPack/tree/master/MSBuildExtensionPack/UI/MVVMLight/Shared.X/XamarinForms.X)
   * or C\# code, etc.
 
 And best practices of user experience also vary across different types of applications:
@@ -54,11 +54,8 @@ In Single Codebase systems:
 * Backend is Tree Trunk. Developer can have Single Codebase for most Backend Applications. 
 * Frontends are Tree Leaves. Developer can’t have Single Codebase for most Frontend Applications.
 See upper cross-platform application tree. Single Language C# and Single codebase can provide:
-* Web application, Asp.Net Web Form, Asp.Net Mvc, and Silverlight
-* Mobile application:
-  - Standard Windows Phone 7.5/8.0 on Windows  Phones
-  - Android and iOS by using Html 5 and Css by customizing Asp.Net Mvc application
-  - Android and iOS native application via 3rd party platform, e.g. Mono
+* Web application, Asp.Net Mvc
+* Android/IOs/Universal Windows Plaform Mobile applications using Xamarin.Forms 2.4.
 * Desktop application:
   - Standard WPF or windows form on Windows OS
   - Linux and Mac OS on top of Mono
@@ -88,10 +85,8 @@ Please refer [Project Linker tutorial](https://msdn.microsoft.com/en-us/library/
 ## C# #if Preprocessor Directives
 Preprocessor directives are commands that are interpreted by the compiler and affect the output or behavior of the build process.
 
-There is some code snippets only needed in one platform, some code snippets not needed in one platform. There are 3 pre-defined symbols:
-* NETFX_CORE, in Windows App Store projects
-* SILVERLIGHT, for Silverlight and Windows Phone projects. It is a Silverlight if only SILVERLIGHT defined.
-* WINDOWSPHONE, for Windows Phone projects only. It is a Windows Phone if both SILVERLIGHT and WINDOWSPHONE defined.
+There is some code snippets only needed in one platform, some code snippets not needed in one platform. There are some pre-defined symbols:
+* XAMARIN, IOS, ANDROID
 
 In generated source code, which will be used together with #if to determine whether a code snippet should be compiled in one target platform.
 
