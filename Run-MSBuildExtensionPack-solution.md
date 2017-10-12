@@ -39,7 +39,7 @@ Database initialization data will be inserted into database if **SqlCmdVar_LoadS
 Database test data will be inserted into database if **SqlCmdVar_DumpTestData** is set to "TRUE".
 
 # Change connection string
-You may have to connection string if your database server(Localhost) or database name(Log4Net) are not default value.
+You may have to connection string if your database server(Localhost) or database name(MSBuildExtensionPack) are not default value.
 
 You can find connection string in Asp.Net Mvc Web.Config and Wcf Web.Config.
 
