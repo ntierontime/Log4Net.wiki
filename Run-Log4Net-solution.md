@@ -1,8 +1,8 @@
 # Get this repository from Github.
-https://github.com/ntierontime/Log4Net
+https://github.com/ntierontime/MSBuildExtensionPack
 
 # Enable NuGet package restore.
-The generated solution, e.g. Log4Net, is using Nuget to manage Online References. "Enable NuGet package restore" should be enabled in Visual Studio.
+The generated solution, e.g. MSBuildExtensionPack, is using Nuget to manage Online References. "Enable NuGet package restore" should be enabled in Visual Studio.
 
 Visual Studio will automatically download missing Nuget packages when this solution is being built first time.
 
@@ -29,7 +29,7 @@ Connection string for Linq to Sql
 ```
 <connectionStrings>
     <clear/>
-    <add name="Log4Net" connectionString="Data Source=Localhost;Initial Catalog=Log4Net;UID=sa;PWD=Qwer~123;" providerName="System.Data.SqlClient"/>
+    <add name="MSBuildExtensionPack" connectionString="Data Source=Localhost;Initial Catalog=MSBuildExtensionPack;UID=sa;PWD=Qwer~123;" providerName="System.Data.SqlClient"/>
 </connectionStrings>
 ```
 
