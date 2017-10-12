@@ -16,7 +16,7 @@
     + [Cross Cutting][Cross-Cutting]
     + [UI Layer Projects][UI-Layer-Projects]
  - [Multiple Target Platforms][Multiple-Target-Platforms]
-    + [VS Solution Folder] [https://github.com/ntierontime/Log4Net/wiki/Visual-Studio-Solution-Folder]
+    + [VS Solution Folder](https://github.com/ntierontime/Log4Net/wiki/Visual-Studio-Solution-Folder)
     + [Linked Projects][Linked-Projects] 
     + [Pre-Processor][Pre-Processor]
   - [Separation of Concerns][Separation-of-Concerns]
