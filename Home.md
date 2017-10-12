@@ -24,7 +24,7 @@ nTier On Time is developing a code generator with a Single Codebase solution  fo
   - PhoneGap/Cordova with Angular JS, Angular JS UI and Bootstrap on Mvc/Mvw.
   - XBOX Application on MVVM
 
-Visual Studio 2015 + Pro and Windows 10 + Pro are required to build and run all types of UI.
+Visual Studio 2015+ Pro and Windows 10+ Pro are required to build and run all types of UI.
 Mandatory Visual Studio Tools you need:
 * Nuget: https://www.nuget.org/
 * Project Linker: https://visualstudiogallery.msdn.microsoft.com/273dbf44-55a1-4ac6-a1f3-0b9741587b9a
