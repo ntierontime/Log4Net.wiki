@@ -9,7 +9,7 @@
   - [Programming Concept][Programming-Concept]
   - [Standardization][Standardization]
   - [Solution Structure][Solution-Structure]
-* [nTierOnTime Introduction][nTierOnTime-Introduction]
+* [nTierOnTime Introduction][nTierOnTime-Introductio]
   - [Naming Convention][Naming-Convention]
     + [Framework Projects][Framework-Projects]
     + [Generated Projects][Generated-Projects]
