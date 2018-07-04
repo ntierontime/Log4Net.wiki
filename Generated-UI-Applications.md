@@ -13,9 +13,9 @@
   - PhoneGap/Cordova with Angular JS, Angular JS UI and Bootstrap on Mvc/Mvw.
   - XBOX Application on MVVM
 
-
 * Asp.Net Mvc
 
 ![](https://github.com/ntierontime/Documents/blob/master/Images/asp.net_mvc.jpg)
 * Xamarin.Forms and MVVM
+
 ![](https://github.com/ntierontime/Documents/blob/master/Images/xamarin.forms.png)
