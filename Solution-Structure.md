@@ -2,7 +2,10 @@ Generated nTier On Time solutions are using same architecture.
 
 Each UI or Service Interface application will base on following standard 4-layer structure.
 
-nTier On Time adopts “[Microsoft Application Architecture Guide](http://www.microsoft.com/en-ca/download/details.aspx?id=16236)".
+nTier On Time adopts 
+"[Architect Modern Web Applications with ASP.NET Core and Azure]https://docs.microsoft.com/en-us/dotnet/standard/modern-web-apps-azure-architecture/"
+"[Enterprise Application Patterns using Xamarin.Forms]https://docs.microsoft.com/en-us/xamarin/xamarin-forms/enterprise-application-patterns/"
+“[Microsoft Application Architecture Guide](http://www.microsoft.com/en-ca/download/details.aspx?id=16236)".
 
 nTier On Time improves/updates the structure. Each component had a unique number.:
 ![](https://github.com/ntierontime/Documents/blob/master/Images/SolutionStructure.png)
