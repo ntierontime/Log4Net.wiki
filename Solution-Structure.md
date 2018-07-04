@@ -10,8 +10,9 @@ nTier On Time adopts:
 
 “[Microsoft Application Architecture Guide](http://www.microsoft.com/en-ca/download/details.aspx?id=16236)".
 
-nTier On Time adopts:
-![](https://www.google.ca/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiyjbvfwobcAhVkzIMKHVHYAakQjRx6BAgBEAU&url=https%3A%2F%2Fwww.edrawsoft.com%2Fazure-diagram-software.php&psig=AOvVaw06RHQYZxVVsF8xPSfZ6ePA&ust=1530830646401389)
+nTier On Time adopts cloud architecture:
+![](https://github.com/ntierontime/Documents/blob/master/Images/n-tier-diagram.png)
+And improves/updates the structure. Each component had a unique number:
 ![](https://github.com/ntierontime/Documents/blob/master/Images/SolutionStructure.png)
 
 5 components groups are:
