@@ -12,4 +12,5 @@
   - Html 5 / Css 3 and Angular JS, Angular JS UI and Bootstrap (Visual Studio .jsproj) 
   - PhoneGap/Cordova with Angular JS, Angular JS UI and Bootstrap on Mvc/Mvw.
   - XBOX Application on MVVM
-
+* Xamarin.Forms and MVVM
+![](https://github.com/ntierontime/Documents/blob/master/Images/xamarin.forms.png)
