@@ -19,7 +19,7 @@
     + [VS Solution Folder](https://github.com/ntierontime/Log4Net/wiki/Visual-Studio-Solution-Folder)
     + [Linked Projects][Linked-Projects] 
     + [Pre-Processor][Pre-Processor]
-  - [Separation of Concern][Separation-of-Concern]
+  - [Separation of Concerns][Separation-of-Concerns]
 * [Generated Asp.Net Mvc][Generated-Asp.Net-Mvc]
 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
