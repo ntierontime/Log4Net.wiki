@@ -4,9 +4,9 @@ Each UI or Service Interface application will base on following standard 4-layer
 
 nTier On Time adopts:
 
-"[Architect Modern Web Applications with ASP.NET Core and Azure]https://docs.microsoft.com/en-us/dotnet/standard/modern-web-apps-azure-architecture/"
+"[Architect Modern Web Applications with ASP.NET Core and Azure](https://docs.microsoft.com/en-us/dotnet/standard/modern-web-apps-azure-architecture/)"
 
-"[Enterprise Application Patterns using Xamarin.Forms]https://docs.microsoft.com/en-us/xamarin/xamarin-forms/enterprise-application-patterns/"
+"[Enterprise Application Patterns using Xamarin.Forms](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/enterprise-application-patterns/)"
 
 “[Microsoft Application Architecture Guide](http://www.microsoft.com/en-ca/download/details.aspx?id=16236)".
 
