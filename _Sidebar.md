@@ -9,7 +9,7 @@
   - [Programming Concept][Programming-Concept]
   - [Standardization][Standardization]
   - [Solution Structure][Solution-Structure]
-* [nTierOnTime Introduction][nTierOnTime-Introduction]
+* [nTierOnTime Overview][nTierOnTime-Overview]
   - [Naming Convention][Naming-Convention]
     + [Framework Projects][Framework-Projects]
     + [Generated Projects][Generated-Projects]
@@ -19,7 +19,7 @@
     + [VS Solution Folder](https://github.com/ntierontime/Log4Net/wiki/Visual-Studio-Solution-Folder)
     + [Linked Projects][Linked-Projects] 
     + [Pre-Processor][Pre-Processor]
-  - [Separation of Concerns][Separation-of-Concerns]
+  - [Separation of Concern][Separation-of-Concern]
 * [Generated Asp.Net Mvc][Generated-Asp.Net-Mvc]
 
 [QuickStart]:https://github.com/ntierontime/Log4Net/wiki/Quick-Start
